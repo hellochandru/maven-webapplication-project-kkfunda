@@ -21,9 +21,9 @@
 		<spring.version>5.3.34</spring.version>
 		<junit.version>4.11</junit.version>
 		<log4j.version>1.2.17</log4j.version>
-		<sonar.host.url>http://52.66.195.0:9000/</sonar.host.url>
+		<sonar.host.url>http://44.192.100.238:9000/</sonar.host.url>
 		<sonar.login>admin</sonar.login>
-		<sonar.password>shivakuu</sonar.password> 
+		<sonar.password>admin123</sonar.password> 
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
@@ -104,7 +104,7 @@
 	    <snapshotRepository>
 	      <id>nexus</id>
 	      <name>KK FUNDA Snapshot Nexus Repository </name>
-	      <url>http://13.127.38.244:8081/repository/Jio-Snapshot/</url>
+	      <url>http://44.214.18.238:8081/repository/snapshot-charda/</url>
 	    </snapshotRepository>
 	    
 	</distributionManagement>
